@@ -1,0 +1,16 @@
+body {
+    background-color: rgb(163, 137, 106);
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.navigation {
+
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    background-color: aqua;
+    padding: 10px;
+    border: radius 12px;
+
+}
